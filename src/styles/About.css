@@ -1,0 +1,61 @@
+@import url("./variables.css");
+
+.about {
+  position: relative;
+  overflow: hidden;
+}
+
+.about .header-section::after {
+  content: "";
+  width: 500px;
+  height: 200px;
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  top: 50px;
+  right: -300px;
+  border-radius: 50%;
+  z-index: -1;
+  opacity: 0.4;
+  background-color: var(--secondary_color);
+}
+
+.about .content {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.about .content .image {
+  max-width: 400px;
+  height: 250px;
+  transition: all 0.5s ease-in-out;
+  cursor: pointer;
+}
+
+.about .content .image:hover {
+  scale: 0.9;
+}
+
+.about .image img {
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about .content .text {
+  margin-top: 15px;
+}
+
+.about .content .text h5 {
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.about .content .text h5 svg {
+  margin-right: 10px;
+}

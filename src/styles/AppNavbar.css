@@ -1,0 +1,90 @@
+@import url("./variables.css");
+
+.navbar {
+  background-color: var(--primary_color) !important;
+  color: var(--secondary_color) !important;
+}
+
+.navbar .navbar-collapse {
+  flex-grow: 0 !important;
+}
+
+.navbar .nav-link {
+  color: white !important;
+  transition: all 0.5s ease-in-out;
+}
+
+.navbar .nav-link svg {
+  color: var(--secondary_color) !important;
+  transition: all 0.5s ease-in-out;
+}
+
+.navbar .nav-link.store {
+  background-color: var(--secondary_color) !important;
+  color: var(--primary_color) !important;
+  border-radius: 5px;
+  padding: 5px 15px;
+  height: fit-content;
+  margin-top: 4px;
+  font-weight: 600;
+  border: 1px solid var(--secondary_color) !important;
+}
+
+.navbar .nav-link.store svg {
+  color: var(--primary_color) !important;
+}
+.navbar .nav-link.store:hover svg {
+  color: var(--secondary_color) !important;
+}
+
+.navbar .nav-link.store:hover {
+  background-color: var(--primary_color) !important;
+  color: var(--secondary_color) !important;
+}
+
+.navbar .navbar-toggler-icon {
+  filter: invert(1) !important;
+}
+
+.navbar button.navbar-toggler:focus,
+.navbar button.navbar-toggler {
+  box-shadow: unset !important;
+}
+
+.nav-link:hover {
+  color: var(--secondary_color) !important;
+}
+
+.navbar .line {
+  position: relative;
+  width: 100%;
+  margin: 6px 0;
+}
+
+.navbar .line::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 0.2px;
+  background-color: var(--secondary_color);
+}
+
+@media (min-width: 992px) {
+  .navbar .line {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) {
+  .navbar img {
+    width: 110px !important;
+  }
+}
+
+@media (min-width: 1200px) {
+  .navbar img {
+    width: 125px !important;
+  }
+}
